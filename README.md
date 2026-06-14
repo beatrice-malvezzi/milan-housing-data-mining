@@ -68,7 +68,7 @@ After the official submission, tree-based ensemble methods were explored, pushin
 - Gradient Boosting Machine (`gbm`)
 - XGBoost with cross-validated hyperparameter tuning
 - Ensemble averaging of the best tree-based models
-These scripts are included in the `extras/` file for reference and are not part of the official report.
+These scripts are included in the `extras.R` file for reference and are not part of the official report.
  
 ---
  
